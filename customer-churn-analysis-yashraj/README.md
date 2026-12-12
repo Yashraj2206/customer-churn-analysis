@@ -65,6 +65,6 @@ customer-churn-analysis-yashraj/
 ```
 
 ## Credits and authorship
-Original project and repository: **Rajnarayan Singh Rajput** — https://github.com/Rajnarayan7773/customer-churn-analysis
+Original project and repository: **Yashraj Singh Sisodiya** — https://github.com/Yashraj2206/customer-churn-analysis
 
 Adapted portfolio version prepared by **Yashraj**, with the original author's permission. The original author is credited for the source project. Changes in this version include removal of direct personal fields and free-text support comments from the database, clearing saved notebook outputs, and portfolio documentation/setup updates. Review the source data and license/permission terms before making this repository public.
