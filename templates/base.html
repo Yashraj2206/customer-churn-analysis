@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Customer churn analytics portfolio project built with Python, SQL and Flask.">
+  <title>{% block title %}Customer Churn Analytics{% endblock %} | Yashraj Sisodiya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="{{ url_for('home') }}"><span class="brand-mark">C</span><span> churn<span class="brand-light">scope</span><small>DATA ANALYTICS PROJECT</small></span></a>
+<button class="menu-toggle" aria-label="Toggle navigation" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+<nav class="nav-links">
+<a class="{{ 'active' if active_page=='home' else '' }}" href="{{ url_for('home') }}">Home</a>
+<a class="{{ 'active' if active_page=='about' else '' }}" href="{{ url_for('about') }}">About</a>
+<a class="{{ 'active' if active_page=='dashboard' else '' }}" href="{{ url_for('dashboard') }}">Dashboard</a>
+<a class="{{ 'active' if active_page=='insights' else '' }}" href="{{ url_for('insights') }}">Insights</a>
+<a class="{{ 'active' if active_page=='methodology' else '' }}" href="{{ url_for('methodology') }}">Methodology</a>
+<a class="nav-cta" href="{{ url_for('customers') }}">Explore data ↗</a>
+</nav></header>
+<main>{% block content %}{% endblock %}</main>
+<footer class="footer"><div><a class="brand footer-brand" href="{{ url_for('home') }}"><span class="brand-mark">C</span><span> churn<span class="brand-light">scope</span><small>DATA ANALYTICS PROJECT</small></span></a><p>Turning subscription data into actionable retention insights.</p></div><div class="footer-meta"><span>Built by <strong>Yashraj
+
+</strong></span><span>Python · SQL · Pandas · Flask</span><span class="sample-note">Portfolio demonstration · 21 customer records</span></div></footer>
+</body></html>

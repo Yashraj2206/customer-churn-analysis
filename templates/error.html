@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block title %}Something went wrong{% endblock %}{% block content %}<section class="page-hero"><div class="eyebrow">APPLICATION ERROR</div><h1>We couldn't load this view.</h1><p>Check that the SQLite database is present beside app.py, then refresh the page.</p><a class="button primary" href="{{ url_for('home') }}">Return home</a></section>{% endblock %}
